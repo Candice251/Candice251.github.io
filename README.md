@@ -1,11 +1,11 @@
-# Hi, I'm Candice 👋
+# Hi, I'm Candice 王冠築👋
 ### 國立陽明交通大學 | 資訊管理與財務金融學系
 
 具備機器學習、NLP 與 LLM 應用的實作經驗，能獨立執行從資料清洗、特徵工程到模型部署的完整 Pipeline。
 
 ## 工作經歷
 
-**[Fiisual](https://tw.fiisual.com/product) | 資料科學實習生 | 2026.01 – 至今**
+**[Fiisual](https://tw.fiisual.com/product) | 資料科學實習生 | 2026.01 – 2026.06**
 
 - 獨立建構全台房價預測系統，處理逾 100 萬筆實價登錄資料，採 LightGBM + 10-Fold CV 建模，六都 R² 達 0.75–0.84，RMSLE 控制在 0.13–0.16
 - 設計 K-means 空間聚類特徵捕捉局部地段溢價，串接捷運、台鐵、高鐵、商圈開放資料計算空間距離特徵，經 SHAP 驗證聚類特徵重要性排名第一
